@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+
+    <groups>
+        <run>
+            <exclude name="Sanity"></exclude>
+            <exclude name="Regression"></exclude>
+        </run>
+    </groups>
+    <test  name="Test_Chrome">
+        <parameter
+                name="os"
+                value="Windows">
+        </parameter>
+        <parameter
+                name="browser"
+                value="chrome">
+        </parameter>
+
+        <classes>
+          <!-- <class name="testCases.TC01RegistrationTest">-->
+               <!--<class name="testCases.TC02LogInTest">-->
+            <class name="testCases.TC03LogInDP">
+
+            </class>
+        </classes>
+    </test>
+
+
+
+</suite>

@@ -1,0 +1,1 @@
+cd C:\Users\USER\IdeaProjects\SeliniumAutomation1 mvn clean test

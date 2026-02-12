@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test  name="Test_Chrome">
+        <parameter
+                name="os"
+                value="Windows">
+        </parameter>
+        <parameter
+                name="browser"
+                value="chrome">
+        </parameter>
+
+        <classes>
+            <class name="testCases.TC01RegistrationTest">
+                <methods><include name="TestRegistration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+
+    <test  name="Test_Firefox">
+        <parameter
+                name="os"
+                value="Windows">
+        </parameter>
+        <parameter
+                name="browser"
+                value="firefox">
+        </parameter>
+
+        <classes>
+            <class name="testCases.TC01RegistrationTest">
+                <methods><include name="TestRegistration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

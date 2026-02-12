@@ -1,0 +1,19 @@
+2026-02-12 09:12:01 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\USER\IdeaProjects\SeliniumAutomation1\Master.xml
+
+2026-02-12 09:12:09 INFO  TC01RegistrationTest:25 - ****Test TC01RegistrationTest Started *** 
+2026-02-12 09:12:10 INFO  TC01RegistrationTest:30 - Enter Records/Data
+2026-02-12 09:12:14 INFO  TC01RegistrationTest:44 - Validation
+2026-02-12 09:12:14 INFO  TC01RegistrationTest:56 - ****Finish*******
+2026-02-12 10:14:04 INFO  TC01RegistrationTest:25 - ****Test TC01RegistrationTest Started *** 
+2026-02-12 10:14:05 INFO  TC01RegistrationTest:30 - Enter Records/Data
+2026-02-12 10:14:11 INFO  TC01RegistrationTest:44 - Validation
+2026-02-12 10:14:11 INFO  TC01RegistrationTest:56 - ****Finish*******
+2026-02-12 10:47:29 INFO  TC01RegistrationTest:25 - ****Test TC01RegistrationTest Started *** 
+2026-02-12 10:47:29 INFO  TC01RegistrationTest:30 - Enter Records/Data
+2026-02-12 10:47:29 INFO  TC01RegistrationTest:44 - Validation
+2026-02-12 10:47:31 INFO  TC01RegistrationTest:56 - ****Finish*******
+2026-02-12 11:00:17 INFO  TC01RegistrationTest:25 - ****Test TC01RegistrationTest Started *** 
+2026-02-12 11:00:18 INFO  TC01RegistrationTest:30 - Enter Records/Data
+2026-02-12 11:00:20 INFO  TC01RegistrationTest:44 - Validation
+2026-02-12 11:00:20 INFO  TC01RegistrationTest:56 - ****Finish*******
